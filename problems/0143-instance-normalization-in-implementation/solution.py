@@ -13,6 +13,5 @@ def instance_normalization(X: np.ndarray, gamma: np.ndarray, beta: np.ndarray, e
     mean = X.sum(axis=(2, 3), keepdims=True) / (H * W)
     variance = np.sum((X - mean) ** 2, axis=(2, 3), keepdims=True) / (H * W)
     norm = (X - mean) / (np.sqrt(variance + epsilon))
-    assert norm.ndim == 4
     y = gamma * norm + beta
     return y

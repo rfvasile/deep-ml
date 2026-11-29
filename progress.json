@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T15:59:56.860Z",
+  "generated_at": "2026-11-29T16:00:08.097Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -517,9 +517,9 @@
       "url": "https://www.deep-ml.com/problems/143",
       "path": "problems/0143-instance-normalization-in-implementation",
       "first_solved_at": "2026-11-29T15:59:55.428Z",
-      "last_pushed_at": "2026-11-29T15:59:55.428Z",
+      "last_pushed_at": "2026-11-29T16:00:07.549Z",
       "language": "python",
-      "lines": 19
+      "lines": 18
     }
   }
 }
