@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T16:00:08.097Z",
+  "generated_at": "2026-11-30T17:03:50.423Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -520,6 +520,19 @@
       "last_pushed_at": "2026-11-29T16:00:07.549Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:137": {
+      "kind": "problem",
+      "id": "137",
+      "title": "Implement a Dense Block with 2D Convolutions",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/137",
+      "path": "problems/0137-implement-a-dense-block-with-2d-convolutions",
+      "first_solved_at": "2026-11-30T17:03:49.802Z",
+      "last_pushed_at": "2026-11-30T17:03:49.802Z",
+      "language": "python",
+      "lines": 55
     }
   }
 }
