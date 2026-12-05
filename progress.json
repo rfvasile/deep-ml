@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T12:27:50.641Z",
+  "generated_at": "2026-12-05T12:48:52.386Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -624,6 +624,19 @@
       "last_pushed_at": "2026-12-05T12:27:50.099Z",
       "language": "python",
       "lines": 44
+    },
+    "problem:156": {
+      "kind": "problem",
+      "id": "156",
+      "title": "Implement SwiGLU activation function",
+      "difficulty": "easy",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/156",
+      "path": "problems/0156-implement-swiglu-activation-function",
+      "first_solved_at": "2026-12-05T12:48:51.750Z",
+      "last_pushed_at": "2026-12-05T12:48:51.750Z",
+      "language": "python",
+      "lines": 18
     }
   }
 }
