@@ -152,7 +152,7 @@ def train_gan(
     D = Discriminator(hidden_dim, learning_rate)
 
     for epoch in range(epochs):
-        # The discriminator makes a first prediction
+        # The discriminator
         x_real = np.random.normal(mean_real, std_real, (batch_size, 1))
         z = np.random.normal(0, 1, (batch_size, latent_dim))
 
@@ -165,7 +165,7 @@ def train_gan(
 
         D.step(*[a + b for a, b in zip(grads_real, grads_fake)])
 
-        # The generator improves by trying to fool the discriminator
+        # The generator
         z = np.random.normal(0, 1, (batch_size, latent_dim))
         x_fake = G(z)
         pred_fake = D(x_fake)
