@@ -29,7 +29,9 @@ def muonclip_qk_clip(W_q: np.ndarray, W_k: np.ndarray, x: np.ndarray, t: float, 
         W_q = W_q * nu**alpha
         W_k = W_k * nu ** (1 - alpha)
 
-        scores_new = (x @ W_q.T) @ (x @ W_k.T).transpose(0, 2, 1) / np.sqrt(W_q.shape[0])
-        return W_q.round(4).tolist(), W_k.round(4).tolist(), True, round(float(np.max(scores_new)), 4)
+        q = x @ W_q.T
+        k = x @ W_k.T
 
-    return W_q.round(4).tolist(), W_k.round(4).tolist(), False, round(float(np.max(scores)), 4)
+        scores = q @ k.mT / np.sqrt(W_q.shape[0])
+
+    return W_q.round(4), W_k.round(4), M > t, np.max(scores).round(4)
