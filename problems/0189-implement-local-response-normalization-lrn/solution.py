@@ -32,6 +32,8 @@ def local_response_normalization(
     idx = np.arange(C)
     lower = np.maximum(0, idx - h)
     upper = np.minimum(C, idx + h + 1)
+    # Mental model for this:
+    # out[:, i, :, :] = csum[:, upper[i], :, :] for i in 0..C-1
     local_sq_sum = np.take(csum, upper, axis=1) - np.take(csum, lower, axis=1)
 
     # Compute the determinator
