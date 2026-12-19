@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:57:31.318Z",
+  "generated_at": "2026-12-19T16:15:29.585Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -689,6 +689,19 @@
       "last_pushed_at": "2026-12-14T14:57:30.555Z",
       "language": "python",
       "lines": 38
+    },
+    "problem:178": {
+      "kind": "problem",
+      "id": "178",
+      "title": "Implement Position-wise Feed-Forward Block with Residual and Dropout",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/178",
+      "path": "problems/0178-implement-position-wise-feed-forward-block-with-residual-and-dropout",
+      "first_solved_at": "2026-12-19T16:15:28.770Z",
+      "last_pushed_at": "2026-12-19T16:15:28.770Z",
+      "language": "python",
+      "lines": 45
     }
   }
 }
