@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:15:29.585Z",
+  "generated_at": "2026-12-19T17:20:00.430Z",
   "items": {
     "problem:22": {
       "kind": "problem",
@@ -702,6 +702,19 @@
       "last_pushed_at": "2026-12-19T16:15:28.770Z",
       "language": "python",
       "lines": 45
+    },
+    "problem:189": {
+      "kind": "problem",
+      "id": "189",
+      "title": "Implement Local Response Normalization (LRN)",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/189",
+      "path": "problems/0189-implement-local-response-normalization-lrn",
+      "first_solved_at": "2026-12-19T17:19:57.103Z",
+      "last_pushed_at": "2026-12-19T17:19:57.103Z",
+      "language": "python",
+      "lines": 41
     }
   }
 }
